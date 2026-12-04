@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe5ed">
+<title>Para María Paulimar ❤️</title>
+<style>
+:root{--pink:#ffe5ed;--rose:#f7a8bd;--red:#b5163b;--wine:#74152e;--white:#fffdfd}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Georgia,'Times New Roman',serif;color:var(--wine);background:radial-gradient(circle at top,#fff 0,#ffe8ef 45%,#f8b8c9 100%);overflow-x:hidden}
+main{width:min(92%,680px);margin:0 auto;padding:34px 0 60px;text-align:center;position:relative;z-index:2}
+.kicker{letter-spacing:3px;text-transform:uppercase;font:12px Arial,sans-serif;color:#b64a68}
+h1{font-size:clamp(2rem,8vw,3.5rem);margin:12px 0;color:var(--red);line-height:1.08}
+p{font-size:1.12rem;line-height:1.7}.panel{background:#ffffffd9;border:1px solid #fff;border-radius:25px;padding:26px 22px;margin:20px 0;box-shadow:0 14px 40px #a52d4b1c}
+button{border:0;border-radius:999px;padding:13px 24px;margin:7px;background:var(--red);color:white;font-size:1rem;cursor:pointer;box-shadow:0 5px 14px #a52d4b30}
+button.secondary{background:#fff;color:var(--red);border:1px solid #e8a0b2}
+button:active{transform:scale(.97)}.hidden{display:none!important}
+#status{min-height:30px;color:#a51d40;font-style:italic}
+.envelope-wrap{perspective:900px;margin:24px auto;width:min(290px,85vw);height:190px;cursor:pointer}
+.envelope{position:relative;width:100%;height:100%;background:#e98ca7;border-radius:8px;box-shadow:0 12px 28px #8b1d3d33}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#d86e8c 50%),linear-gradient(215deg,transparent 49%,#f3a5b9 50%);border-radius:8px}
+.flap{position:absolute;z-index:3;top:0;left:0;width:0;height:0;border-left:145px solid transparent;border-right:145px solid transparent;border-top:108px solid #f7b6c7;transform-origin:top;transition:transform .8s}
+.seal{position:absolute;z-index:4;top:76px;left:calc(50% - 22px);width:44px;height:44px;border-radius:50%;background:#b5163b;color:white;display:grid;place-items:center;font-size:22px}
+.letter{background:#fffdfd;border:1px solid #f2c2cf;border-radius:8px;padding:26px 23px;text-align:left;box-shadow:0 12px 35px #8b1d3d20;line-height:1.8;white-space:normal}
+.letter h2{text-align:center;color:var(--red);font-size:1.8rem}.signature{text-align:right;color:var(--red);font-style:italic;font-size:1.3rem}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:1}.heart{position:absolute;bottom:-30px;color:#d93660;opacity:.45;animation:rise linear infinite}@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+.small{font:13px Arial,sans-serif;color:#9d5368}.music-note{font-size:12px;color:#9d5368}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+<main>
+  <div class="kicker">Una sorpresa hecha con amor</div>
+  <h1>Para mi ciela hermosa<br>María Paulimar ❤️</h1>
+  <section class="panel" id="intro">
+    <p>Antes de abrir esta cartita, quiero hacerte unas preguntitas…<br><strong>¿Estás lista para recibir un poquito de todo el amor que siento por ti?</strong></p>
+    <button onclick="answer(1)">¡Claro que sí! 💗</button>
+    <button class="secondary" onclick="answer(2)">Tengo curiosidad 🙈</button>
+    <div id="status"></div>
+  </section>
+  <section class="panel hidden" id="question">
+    <p id="questionText"><strong>¿Sabes lo especial que eres para mí?</strong></p>
+    <button onclick="nextQuestion()">Sí, lo sé ❤️</button>
+    <button class="secondary" onclick="nextQuestion()">Quiero que me lo recuerdes 🥺</button>
+  </section>
+  <section class="panel hidden" id="envelopeSection">
+    <p>Entonces esta cartita es para ti. Toca el sobre para descubrir lo que guardé en él. 💌</p>
+    <div class="envelope-wrap" onclick="openLetter()" aria-label="Abrir carta">
+      <div class="envelope"><div class="flap" id="flap"></div><div class="seal">♥</div></div>
+    </div>
+    <div class="small">Toca el sobre para abrirlo</div>
+  </section>
+  <section class="letter hidden" id="letter">
+    <h2>Mi ciela hermosa ❤️</h2>
+    <p>¡Muy buenos días, mi amor! ☀️❤️</p>
+    <p>Hoy quiero recordarte lo inmensamente especial que eres para mí. Desde que llegaste a mi vida, hay pensamientos, momentos y sonrisas que inevitablemente llevan tu nombre. A veces basta con recordar tu mirada o imaginar tu sonrisa para que mi día se vuelva un poquito más bonito.</p>
+    <p>Quiero que sepas que te llevo presente incluso cuando estamos lejos. Puede que no siempre encuentre las palabras perfectas para explicar lo que siento, pero mi cariño por ti está en cada mensaje, en cada detalle y en esas ganas enormes de verte feliz.</p>
+    <p>María Paulimar de Hernández Rivero, gracias por ser tú, por tu forma de existir y por ocupar un lugar tan bonito en mi corazón. No quiero prometerte un mundo perfecto; quiero ofrecerte sinceridad, respeto, paciencia, complicidad y muchas razones para sonreír.</p>
+    <p>Si algún día dudas de lo mucho que significas para mí, vuelve a leer estas líneas: eres alguien que quiero cuidar, valorar y seguir eligiendo con cariño. Ojalá pudiera darte ahora mismo un abrazo largo, de esos que dicen todo lo que a veces las palabras no alcanzan a expresar.</p>
+    <p>Te mando un millón de besos y todo mi cariño. Que nunca te falten motivos para sonreír, y que siempre recuerdes lo hermosa y valiosa que eres. 💋🌹</p>
+    <p class="signature">Con todo mi amor,<br>alguien que piensa en ti. ❤️</p>
+  </section>
+  <section class="panel hidden" id="end">
+    <h2>Y esto es solo un pedacito… 💞</h2>
+    <p>Mi deseo es seguir creando contigo recuerdos bonitos.</p>
+    <button onclick="share()">Compartir esta sorpresa 💌</button>
+    <button class="secondary" onclick="replay()">Volver a leer</button>
+  </section>
+  <p class="music-note">♫ Música romántica instrumental original · Pulsa “Activar música” para escucharla</p>
+  <button class="secondary" id="musicButton" onclick="toggleMusic()">♫ Activar música</button>
+</main>
+<script>
+let step=0, audioCtx=null, musicTimer=null, musicOn=false, noteIndex=0;
+const melody=[261.63,329.63,392.00,329.63,293.66,349.23,440.00,349.23,261.63,329.63,392.00,523.25,440.00,392.00,349.23,329.63];
+function answer(which){document.getElementById('intro').classList.add('hidden');document.getElementById('question').classList.remove('hidden');document.getElementById('status').textContent=which===1?'¡Esa actitud me encanta! 💕':'Entonces prepárate para una sorpresa bonita. 💗';}
+function nextQuestion(){document.getElementById('question').classList.add('hidden');document.getElementById('envelopeSection').classList.remove('hidden');}
+function openLetter(){document.getElementById('flap').style.transform='rotateX(180deg)';setTimeout(()=>{document.getElementById('envelopeSection').classList.add('hidden');document.getElementById('letter').classList.remove('hidden');document.getElementById('end').classList.remove('hidden');},550);}
+function toggleMusic(){if(musicOn){stopMusic();return;}startMusic();}
+function startMusic(){const AC=window.AudioContext||window.webkitAudioContext;if(!AC){alert('Tu navegador no permite reproducir esta música.');return;}audioCtx=audioCtx||new AC();audioCtx.resume();musicOn=true;document.getElementById('musicButton').textContent='♫ Pausar música';playNote();musicTimer=setInterval(playNote,520);}
+function playNote(){if(!musicOn||!audioCtx)return;const now=audioCtx.currentTime;const freq=melody[noteIndex%melody.length];noteIndex++;const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=freq;gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(.075,now+.04);gain.gain.exponentialRampToValueAtTime(.0001,now+.48);osc.connect(gain);gain.connect(audioCtx.destination);osc.start(now);osc.stop(now+.5);}
+function stopMusic(){musicOn=false;clearInterval(musicTimer);document.getElementById('musicButton').textContent='♫ Activar música';}
+function replay(){document.getElementById('letter').classList.add('hidden');document.getElementById('end').classList.add('hidden');document.getElementById('intro').classList.remove('hidden');}
+async function share(){const data={title:'Una carta para María Paulimar',text:'Tengo una sorpresa para ti ❤️',url:location.href};if(navigator.share){try{await navigator.share(data)}catch(e){}}else{try{await navigator.clipboard.writeText(location.href);alert('Enlace copiado.')}catch(e){alert('Copia el enlace desde la barra del navegador.')}}}
+for(let i=0;i<18;i++){const h=document.createElement('span');h.className='heart';h.textContent=Math.random()>.5?'♥':'♡';h.style.left=Math.random()*100+'%';h.style.fontSize=(14+Math.random()*22)+'px';h.style.animationDuration=(9+Math.random()*12)+'s';h.style.animationDelay=(-Math.random()*15)+'s';document.getElementById('hearts').appendChild(h);}
+</script>
+</body></html>
